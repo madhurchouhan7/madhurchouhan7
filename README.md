@@ -1,27 +1,117 @@
-# 💫 About Me:
-- 🔭 I’m currently working on **LLM Applications, RAG Systems, Agentic AI, and AI Infrastructure**<br>- 🤝 I’m looking to collaborate on **Open Source AI/ML Projects, Research, and GenAI Applications**<br>- 🙌 I’m looking for help with **Distributed LLM Inference, CUDA, MLOps, and Large-Scale AI Systems**<br>- 🌱 I’m currently learning **NLP, Transformers, Fine-tuning, RAG, AI Agents, FastAPI, and System Design**<br>- 💬 Ask me about **Machine Learning, Deep Learning, LLMs, Python, Flutter, and Backend Development**<br>- 📄 Research Interests: **Healthcare AI, LLM Systems, Computer Vision, and AI for Edge Devices**<br>- ⚡ Fun fact: **I enjoy turning research papers into real-world AI products and believe the best way to learn is by building.**
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · madhurchouhan7</sub></p>
+<h1>Madhur</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building AI/ML systems, LLMs &amp; developer tools.
+ECE student | Researcher | Open-source learner</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Indore</sub></p>
+<p><a href="https://github.com/madhurchouhan7">GitHub</a> &nbsp;·&nbsp; <a href="https://madhur-personal-portfolio.vercel.app/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/ChouhanMad80205">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/30585596?u=246152dff012fec3800aaa0a70157f9163d2ebfb&amp;v=4" width="180" alt="Madhur GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pharaaohh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/madhur-chouhan07) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ChouhanMad80205) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:madhurchouhan7@gmail.com) 
+<h2>What teams can evaluate quickly</h2>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=madhurchouhan7&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=madhurchouhan7&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=madhurchouhan7&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Dart · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>41 repositories · 5 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>721 contributions · 115 active days</p></td>
+</tr>
+</table>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=madhurchouhan7&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+<p><sub>Building AI/ML systems, LLMs &amp; developer tools.
+ECE student | Researcher | Open-source learner</sub></p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<h2>Proof at a glance</h2>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=madhurchouhan7&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>41</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>721</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
----
-[![](https://komarev.com/ghpvc/?username=madhurchouhan7&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=madhurchouhan7"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Madhur GitHub proof metrics" />
+</picture></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&repos=madhurchouhan7%2FTransformers-from-scratch%2Cmadhurchouhan7%2Ftiny-llm%2Cmadhurchouhan7%2Fsynovia_ai_telehealth_app%2Cmadhurchouhan7%2FWattWise-App-MONO-REPO&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&repos=madhurchouhan7%2FTransformers-from-scratch%2Cmadhurchouhan7%2Ftiny-llm%2Cmadhurchouhan7%2Fsynovia_ai_telehealth_app%2Cmadhurchouhan7%2FWattWise-App-MONO-REPO&v=recruiter-projects-1&mode=dark" width="100%" alt="Madhur selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/madhurchouhan7/Transformers-from-scratch">Transformers-from-scratch</a></h3>
+<p>Transformer architecture built completely from scratch</p>
+<p><sub>Jupyter Notebook · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/madhurchouhan7/Transformers-from-scratch">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/madhurchouhan7/tiny-llm">tiny-llm</a></h3><p>50M parameter GPT-2-style decoder-only Transformer</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/madhurchouhan7/synovia_ai_telehealth_app">synovia_ai_telehealth_app</a></h3><p>Synovia is an AI-powered mobile health assistant that enables users to check their symptoms, get personalized health insights, and receive smart medi</p><p><sub>Dart · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/madhurchouhan7/WattWise-App-MONO-REPO">WattWise-App-MONO-REPO</a></h3><p>WattWise is a cross-platform energy management application that helps Indian households understand, track, and reduce their electricity consumption. B</p><p><sub>Dart · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Madhur technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>60% of public code</sub></td>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=madhurchouhan7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30585596%3Fu%3D246152dff012fec3800aaa0a70157f9163d2ebfb%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Madhur contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/madhurchouhan7">GitHub</a><br /><a href="https://madhur-personal-portfolio.vercel.app/">Website</a><br /><a href="https://x.com/ChouhanMad80205">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Madhur · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=madhurchouhan7">GitSkins</a></sub></p>
