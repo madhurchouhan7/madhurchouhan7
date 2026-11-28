@@ -3,11 +3,9 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · madhurchouhan7</sub></p>
-<h1>Madhur</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building AI/ML systems, LLMs &amp; developer tools.
-ECE student | Researcher | Open-source learner</p>
+<h1>Madhur Chouhan</h1>
+<h2>Building AI/ML systems, LLMs &amp; developer tools.
+ECE student | Researcher | Open-source learner</h2>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Indore</sub></p>
 <p><a href="https://github.com/madhurchouhan7">GitHub</a> &nbsp;·&nbsp; <a href="https://madhur-personal-portfolio.vercel.app/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/ChouhanMad80205">X</a></p>
